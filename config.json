@@ -1,0 +1,39 @@
+{
+  "chain": "base",
+  "protocol": "aerodrome",
+  "pool_type": "volatile",
+  "base_token": "AERO",
+  "quote_token": "USDC",
+  "data_granularity": "5m",
+  "rsi_period": 14,
+  "lower_band": 45,
+  "upper_band": 55,
+  "entry_usdc_pct": 95,
+  "entry_usdc_buffer_pct": 5,
+  "exit_aero_pct": 100,
+  "max_slippage_bps": 50,
+  "max_price_impact_bps": 75,
+  "cooldown_confirmed_candles": 1,
+  "force_action": "",
+  "token_funding": [
+    {
+      "symbol": "AERO",
+      "address": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+      "chain": "base",
+      "amount": "0",
+      "amount_type": "usd"
+    },
+    {
+      "symbol": "USDC",
+      "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "chain": "base",
+      "amount": "100",
+      "amount_type": "usd"
+    }
+  ],
+  "anvil_funding": {
+    "ETH": 10,
+    "AERO": 10,
+    "USDC": 1000
+  }
+}

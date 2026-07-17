@@ -1,0 +1,5 @@
+{
+  "display_name": "AERO/USDC 5m RSI Crossover",
+  "description": "Monitor the Base Aerodrome Classic AERO/USDC RSI(14) crossover: 45/55 bands, active side, swap lifecycle, execution costs, and realized USDC PnL.",
+  "icon": "📈"
+}
